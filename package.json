@@ -1,0 +1,1 @@
+{"name":"joker-personal-assistant","version":"1.0.0","private":true,"description":"JOKER PWA para iPhone","scripts":{"start":"node server.js"},"engines":{"node":">=18"}}
